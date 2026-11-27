@@ -1,0 +1,9 @@
+Put your own photos in this folder and name them exactly:
+profile.jpg  (main circular profile photo at the top)
+photo-1.jpg
+photo-2.jpg
+photo-3.jpg
+photo-4.jpg
+
+Use JPG or convert your photos to JPG. Keep these filenames exactly.
+The page will show labelled placeholders until you add the photos.

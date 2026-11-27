@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070914">
+<title>Mohd Jaun Rizvi | Creative Technologist</title>
+<style>
+:root{--bg:#070914;--panel:rgba(255,255,255,.065);--line:rgba(255,255,255,.13);--text:#f5f7ff;--muted:#a6aec6;--cyan:#67e8f9;--violet:#a78bfa;--gold:#f4d18a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 5%,#18244b 0,transparent 36%),radial-gradient(ellipse at 85% 30%,#281447 0,transparent 32%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent 85%);z-index:-1}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,91%);margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0}.brand{font-weight:850;letter-spacing:.08em}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:25px;color:var(--muted);font-size:.9rem}.navlinks a:hover{color:white}
+.hero{min-height:86vh;display:grid;place-items:center;text-align:center;padding:40px 0 75px;position:relative}.orb{position:absolute;width:330px;height:330px;border-radius:50%;background:linear-gradient(135deg,#67e8f9,#8b5cf6);filter:blur(80px);opacity:.19;top:15%;left:calc(50% - 165px);animation:float 7s ease-in-out infinite}.profile-frame{width:190px;height:190px;margin:0 auto 28px;padding:5px;border-radius:50%;background:conic-gradient(from 20deg,var(--cyan),var(--violet),var(--gold),var(--cyan));box-shadow:0 0 55px #67e8f933;transform:translateZ(35px)}.profile-frame img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:5px solid #0b1020}.photo-placeholder{display:grid;place-items:center;background:linear-gradient(135deg,#1e3157,#281b48);color:#dceaff;font-size:.8rem;text-align:center;padding:20px}
+.eyebrow{color:var(--cyan);text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;font-weight:800}.hero h1{font-size:clamp(2.7rem,7vw,5.7rem);line-height:.98;letter-spacing:-.055em;margin:16px 0}.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--cyan),#c4b5fd,var(--gold));background-clip:text;color:transparent}.hero p{max-width:650px;margin:0 auto;color:var(--muted);font-size:1.08rem;line-height:1.8}.actions{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{padding:13px 20px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.06);font-weight:750;font-size:.9rem;transition:.25s}.btn.primary{background:linear-gradient(100deg,#67e8f9,#a78bfa);color:#07101d;border:0}.btn:hover{transform:translateY(-4px);box-shadow:0 12px 30px #0007}
+section{padding:80px 0}.section-head{margin-bottom:30px}.section-head h2{font-size:clamp(2rem,4vw,3.1rem);letter-spacing:-.04em;margin:8px 0}.section-head p{color:var(--muted);max-width:650px;line-height:1.7}.glass{background:var(--panel);border:1px solid var(--line);border-radius:25px;backdrop-filter:blur(18px);box-shadow:0 20px 60px #0004;transform-style:preserve-3d;transition:transform .18s ease,border-color .2s}.glass:hover{border-color:#9beafa66}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}.about-card{padding:30px}.about-card p{color:var(--muted);line-height:1.85}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.stat{padding:23px;border-radius:20px;background:rgba(255,255,255,.045);border:1px solid var(--line)}.stat strong{display:block;font-size:1.5rem;color:var(--cyan)}.stat span{font-size:.82rem;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.shot{height:230px;overflow:hidden;border-radius:20px;position:relative}.shot img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.shot:hover img{transform:scale(1.08)}.shot .photo-placeholder{height:100%;font-size:.78rem}
+.skills{display:flex;gap:10px;flex-wrap:wrap}.chip{padding:10px 14px;border:1px solid var(--line);border-radius:999px;color:#dce5ff;background:#ffffff09;font-size:.88rem}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.project{padding:25px;min-height:205px;position:relative;overflow:hidden}.project:after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;background:var(--glow,#67e8f9);filter:blur(75px);opacity:.18;right:-35px;bottom:-50px}.project h3{font-size:1.25rem;margin:12px 0 8px}.project p{color:var(--muted);line-height:1.65;margin:0 0 17px}.status{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:800}.project small{color:#b9c4df}
+.contact{padding:36px;display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}.contact h2{font-size:2rem;margin:8px 0}.contact p{color:var(--muted);margin:0}.contact-links{display:flex;gap:12px;flex-wrap:wrap}.contact-link{padding:13px 16px;border-radius:14px;border:1px solid var(--line);background:#ffffff08}.contact-link b{display:block;font-size:.72rem;color:var(--cyan);margin-bottom:4px}.contact-link span{font-size:.9rem}
+footer{padding:35px 0 45px;color:#77819d;font-size:.82rem;text-align:center}.top{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#d5f7ff;color:#09101e;font-weight:900;box-shadow:0 8px 30px #0008}
+@keyframes float{50%{transform:translateY(-25px) scale(1.08)}}@media(max-width:760px){.navlinks{gap:12px;font-size:.76rem}.about-grid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.shot{height:190px}.projects{grid-template-columns:1fr}.hero{min-height:78vh}.contact{padding:25px}}@media(max-width:420px){.navlinks a:nth-child(2){display:none}.profile-frame{width:160px;height:160px}}
+</style>
+</head>
+<body>
+<header class="wrap nav"><a class="brand" href="#">JAUN<span>.</span>RIZVI</a><nav class="navlinks"><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section class="hero wrap">
+ <div class="orb"></div>
+ <div style="position:relative">
+  <div class="profile-frame"><img src="images/profile.jpg" alt="Mohd Jaun Rizvi" onerror="this.style.display='none';this.parentElement.classList.add('photo-placeholder');this.parentElement.textContent='ADD YOUR PROFILE PHOTO'"></div>
+  <div class="eyebrow">Independent Creator · Building What's Next</div>
+  <h1>Mohd Jaun<br><em>Rizvi.</em></h1>
+  <p>A politician, athlete, game developer and technology creator with a passion for turning ideas into action. I explore web and app development, design digital experiences, create game concepts and stay connected with sports and public life.</p>
+  <div class="actions"><a class="btn primary" href="#projects">Explore My Work ↗</a><a class="btn" href="#contact">Let's Connect</a></div>
+ </div>
+</section>
+<section class="wrap" id="about">
+ <div class="section-head"><div class="eyebrow">The person behind the ideas</div><h2>Curious mind. Builder's mindset.</h2></div>
+ <div class="about-grid">
+  <article class="glass about-card"><p>I'm <b>Mohd Jaun Rizvi</b> — a politician, athlete, game developer and independent technology creator. My interests bring together public life, sports, gaming and technology. I enjoy building websites and apps, exploring game development, experimenting with fresh ideas and improving every project step by step.</p><p>My goal is to create useful, memorable digital products and grow as a developer, designer and entrepreneur. I believe every big product begins with one idea — and the courage to start.</p><div class="skills"><span class="chip">Politician</span><span class="chip">Athlete</span><span class="chip">Game Developer</span><span class="chip">Web Developer</span><span class="chip">App Developer</span><span class="chip">UI / UX Designer</span><span class="chip">Prompt Engineer</span></div></article>
+  <div class="stats"><div class="stat"><strong>01</strong><span>Think creatively</span></div><div class="stat"><strong>02</strong><span>Build consistently</span></div><div class="stat"><strong>03</strong><span>Learn every day</span></div><div class="stat"><strong>∞</strong><span>Ideas to explore</span></div></div>
+ </div>
+</section>
+<section class="wrap" id="gallery"><div class="section-head"><div class="eyebrow">A little more about me</div><h2>Beyond the screen.</h2><p>Add four of your favourite photos here. The captions are editable and should describe the real moments shown in your pictures.</p></div>
+ <div class="gallery">
+  <div class="glass shot"><img src="images/photo-1.jpg" alt="Jaun Rizvi photo 1" onerror="this.style.display='none';this.parentElement.innerHTML+='<div class=&quot;photo-placeholder&quot;>ADD PHOTO 1<br>Personal portrait</div>'"></div>
+  <div class="glass shot"><img src="images/photo-2.jpg" alt="Jaun Rizvi photo 2" onerror="this.style.display='none';this.parentElement.innerHTML+='<div class=&quot;photo-placeholder&quot;>ADD PHOTO 2<br>Creative side</div>'"></div>
+  <div class="glass shot"><img src="images/photo-3.jpg" alt="Jaun Rizvi photo 3" onerror="this.style.display='none';this.parentElement.innerHTML+='<div class=&quot;photo-placeholder&quot;>ADD PHOTO 3<br>Everyday moments</div>'"></div>
+  <div class="glass shot"><img src="images/photo-4.jpg" alt="Jaun Rizvi photo 4" onerror="this.style.display='none';this.parentElement.innerHTML+='<div class=&quot;photo-placeholder&quot;>ADD PHOTO 4<br>My journey</div>'"></div>
+ </div>
+</section>
+<section class="wrap" id="projects"><div class="section-head"><div class="eyebrow">What I'm working towards</div><h2>Upcoming projects.</h2><p>Ideas in progress — each one is a step towards building something meaningful.</p></div>
+ <div class="projects">
+  <article class="glass project" style="--glow:#67e8f9"><div class="status">In development</div><h3>Jauvexa AI</h3><p>An intelligent AI assistant concept designed to support learning, problem-solving, creativity and everyday productivity.</p><small>AI · Learning · Productivity</small></article>
+  <article class="glass project" style="--glow:#86efac"><div class="status">Website built · App upcoming</div><h3>ShiaSphere</h3><p>A learning-focused digital platform bringing Islamic knowledge, duas, ziyarat and educational content into one accessible experience.</p><small>Education · Community · Mobile</small></article>
+  <article class="glass project" style="--glow:#c4b5fd"><div class="status">Upcoming</div><h3>World Bridge</h3><p>A digital platform concept focused on connecting people and ideas through a useful web and mobile experience.</p><small>Web · App</small></article>
+  <article class="glass project" style="--glow:#f4d18a"><div class="status">Concept stage</div><h3>Lucknow GTA</h3><p>An open-world mobile game concept inspired by the streets and atmosphere of Lucknow, with missions and an original player journey.</p><small>Game design · Mobile</small></article>
+ </div>
+</section>
+<section class="wrap" id="contact"><div class="glass contact"><div><div class="eyebrow">Have an idea? Let's talk.</div><h2>Let's create something great.</h2><p>For collaborations, projects or a friendly hello, feel free to reach out.</p></div><div class="contact-links"><a class="contact-link" href="https://instagram.com/syedjaunrizvi" target="_blank" rel="noopener"><b>INSTAGRAM</b><span>@syedjaunrizvi ↗</span></a><a class="contact-link" href="mailto:contactjaunrizvi@gmail.com"><b>EMAIL</b><span>contactjaunrizvi@gmail.com ↗</span></a></div></div></section>
+</main>
+<footer class="wrap">© <span id="year"></span> Mohd Jaun Rizvi. Designed with curiosity and built for the future.</footer>
+<a class="top" href="#" aria-label="Back to top">↑</a>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.querySelectorAll('.glass').forEach(card=>{
+ card.addEventListener('mousemove',e=>{if(innerWidth<800)return;const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform=`perspective(900px) rotateX(${-y*5}deg) rotateY(${x*5}deg) translateY(-3px)`});
+ card.addEventListener('mouseleave',()=>card.style.transform='perspective(900px) rotateX(0) rotateY(0)');
+});
+</script>
+</body></html>
